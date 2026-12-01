@@ -44,3 +44,5 @@ verify-output/
 
 # TODO(stack): add the stack's build output, generated code and secret-bearing config files
 
+# Delegation to Codex is per member (each has their own login); copy .claude/delegate.example.json to enable it.
+.claude/delegate.json

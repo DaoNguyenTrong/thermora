@@ -10,6 +10,10 @@ Write only the **why** — the reasoning and rejected alternative. Never "what w
 
 ---
 
+### 2026-12-01 — A delegated Codex reviewer is confined by flags; the implementer runs unsandboxed by opt-in
+
+A second agent runtime brings its own member-level settings: execpolicy rules and personal MCP servers that reach Plane. So execpolicy rules are ignored, servers other than codegraph and serena are switched off, serena is limited to its read tools, and an unreadable server list stops the run. Reviewers run read-only with hooks off, no network and no escalation. With a sandbox, Codex hooks still run outside it, so a planted `bunfig.toml` or edited guard ran with `.git` writable and the network open (spike); the quarantine needed to contain that kept breaking. User decision (2026-12-01): accept the risk and run the implementer without a sandbox (`--dangerously-bypass-approvals-and-sandbox`), hooks on so the Bash guard stays, commits allowed locally, only if the member sets `"implementerSandbox": "none"` in `.claude/delegate.json`. Violations (branch, `main`/`dev`, history, guarded files, leftovers) are detected after the run, not prevented. Rejected: more guards and quarantine around a sandboxed implementer.
+
 ### 2026-11-25 — No Plane sync in CI
 
 Supersedes: CI syncs work item state to Plane
